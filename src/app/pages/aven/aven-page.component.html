@@ -1,0 +1,28 @@
+<h1>AVENGER</h1>
+
+<dl>
+  <td>Person:</td>
+  <dd>{{ name() | uppercase}}</dd>
+
+  <td>Hability:</td>
+  <DD>{{ hability() }}</DD>
+
+  <td>Methode:</td>
+  <dd>{{ avenDescription() }}</dd>
+  <!-- <dd>Se escribe en archivos .css o en <code>&lt;style&gt;</code>.</dd> un dt puede tener varios dd -->
+</dl>
+ <div class="hero-actions">
+  <button (click)="changePerson()" class="btn-custom btn-primary">
+    Change personaje
+  </button>
+
+  <button (click)="changeHability()" class="btn-custom btn-outline-primary">
+    Change hability
+  </button>
+
+  <button (click)="resetPerson()" class="btn-custom btn-outline-danger">
+    Reset
+  </button>
+</div><button (click)="changePerson()"></button>
+ <button (click)="changeHability()"></button>
+<button (click)="resetPerson()"></button>
