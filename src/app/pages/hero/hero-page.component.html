@@ -1,23 +1,24 @@
 <h1>{{ name() }}</h1>
 
 <dl>
-  <dt>Nombre:</dt>
+  <td>Nombre:</td>
   <dd>{{ name() }}</dd>
 
   <td>Edad:</td>
   <dd>{{ age() }}</dd>
 
-  <dt>Método:</dt>
-  <dd>{{ getHeroDescription() }}</dd>
+  <td>Método:</td>
+  <dd>{{ heroDescription() }}</dd>
 
-  <dt>Capitalizado:</dt>
-  <dd>{{ name().toUpperCase() }}</dd>
+  <td>Capitalizado:</td>
+  <!-- <dd>{{ capitalizeName() }}</dd> -->
+  <dd>{{ name() | uppercase }}</dd>
 </dl>
 
 <button (click)="changeHero()" class="btn btn-primary ms-2">
   Cambiar nombre
 </button>
 
-<button (click)="changeAge()" class="btn btn-primary ms-2">Cambiar edad</button>
+<button (click)="changeAge()" class="btn btn-outline-primary ms-2">Cambiar edad</button>
 
-<button (click)="resetForm()" class="btn btn-primary mx-2">Reset</button>
+<button (click)="resetForm()" class="btn btn-outline-danger mx-2">Reset</button>
