@@ -1,11 +1,12 @@
 import { Component } from '@angular/core';
-import { RouterLink } from '@angular/router';
+import { RouterLink, RouterLinkActive } from '@angular/router';
 
 @Component({
   imports: [
-    RouterLink
+    RouterLink, RouterLinkActive
   ],
   selector: 'app-navbar',
   templateUrl: './navbar.html',
+  styleUrl: './navbar.css'
 })
 export class NavbarComponent {}
