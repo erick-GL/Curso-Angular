@@ -1,12 +1,19 @@
 import { Component, signal } from "@angular/core";
-import { RouterLink } from "@angular/router";
 
+interface Character {
+  id: number;
+  name: string;
+  power: number;
+}
 
 @Component({
   templateUrl: './dragonball-page.component.html',
 })
 
 export class DragonballPageComponent {
-  name = signal('Kakarot');
-  power =signal('Kame-hame-ha')
+  characters = signal<Character[]>([
+    {id:1, name: 'Trunks', power: 9001},
+    {id:2, name: 'Vegueta', power: 8000},
+    {id:3, name: 'Gohan', power: 10000},
+  ]);
 }
