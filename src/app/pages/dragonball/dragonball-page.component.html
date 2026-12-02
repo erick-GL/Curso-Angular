@@ -11,19 +11,25 @@
   </div>
 
   <div class="col-12 col-sm-6">
-    <h3>Listado</h3>
+    <h3>Listado fuertes</h3>
     <ul>
       @for (character of characters(); track character.id; let idx = $index) {
-      <li>
-        <span>{{idx + 1}} - {{ character.name }}</span>
-        <strong
-          /* [ngClass]="powerClasses()" */
-          [class.text-danger]="character.power > 9000"
-          [class.text-info]="character.power < 9000"
-        >
-           ({{ character.power }})
-        </strong>
-      </li>
+
+        @if ( character.power > 500) {
+
+          <li>
+            <span>{{idx + 1}} - {{ character.name }}</span>
+            <strong
+              /* [ngClass]="powerClasses()" */
+              [class.text-danger]="character.power > 9000"
+              [class.text-info]="character.power < 9000"
+            >
+              ({{ character.power }})
+            </strong>
+          </li>
+        } @else {
+          <li><strong>Aquí no hay nadie</strong></li>
+        }
       }
     </ul>
 
