@@ -15,5 +15,9 @@ export const routes: Routes = [
   {
     path: 'aven',
     component: AvenPageComponent
+  },
+  {
+    path: '**',
+    redirectTo: '',
   }
 ];
