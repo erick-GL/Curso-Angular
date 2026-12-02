@@ -1,4 +1,5 @@
 import { Component, signal } from "@angular/core";
+import { CharacterList } from "../../components/dragonball/character-list/character-list";
 
 interface Character {
   id: number;
@@ -8,7 +9,7 @@ interface Character {
 
 @Component({
   templateUrl: './dragonball-super-page.component.html',
-  imports: [],
+  imports: [CharacterList],
   selector: 'dragonball-super',
 })
 
