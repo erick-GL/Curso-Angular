@@ -6,7 +6,5 @@ import { Character } from '../../../interfaces/character.interface';
   templateUrl: './character-list.html',
 })
 export class CharacterList {
-  characters = input.required<Character[]>();
-  listName = input.required<string>()
-
+characters = input.required<Character[]>();
 }

@@ -1,4 +1,4 @@
-<h3>{{ listName() }}</h3>
+<h3>Listado fuertes</h3>
     <ul>
       @for (character of characters(); track character.id; let idx = $index) {
 
@@ -11,9 +11,11 @@
               [class.text-info]="character.power < 9000"
             >
               ({{ character.power }})
+              ({{ character.ability }})
+
             </strong>
           </li>
-          } @else {
+        } @else {
           <li><strong>Aquí no hay nadie</strong></li>
         }
       }

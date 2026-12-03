@@ -3,18 +3,25 @@
     <input
       type="text"
       class="form-control"
-      placeholder="nombre"
+      placeholder="Nombre"
       [value]="name()"
       (change)="name.set(txtName.value)"
-      (input)="name.set(txtName.value)"
       #txtName
       >
     <input
       type="number"
       class="form-control mt-2"
-      placeholder="poder"
-      [value]="power()"
+      placeholder="Nivel de Pelea"
+      [value]="power() || ''"
       (input)="power.set(+numPower.value)"
       #numPower
+    >
+    <input
+    type="text"
+    class="form-control mt-2"
+    placeholder="Habilidad especial"
+    [value]="ability()"
+    (input)="ability.set(txtAbility.value)"
+    #txtAbility
     >
     <button (click)="addCharacter()" class="mt-2 btn btn-primary">Agregar</button>
