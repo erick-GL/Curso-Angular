@@ -1,3 +1,13 @@
-<input (input)="nombre.set($any($event.target).value)" placeholder="Nombre" [value]="nombre()">
-<input (input)="poder.set($any($event.target).value)" placeholder="Poder" [value]="poder()">
-<button (click)="agregarNinja()">Agregar ninja</button>
+<input
+  (input)="nombre.set($any($event.target).value)"
+  class="form-control"
+  placeholder="Nombre"
+  [value]="nombre()"
+>
+<input
+  (input)="poder.set($any($event.target).value)"
+  class="form-control mt-2"
+  placeholder="Poder"
+  [value]="poder()"
+>
+<button (click)="agregarNinja()" class="btn btn-primary mt-2">Agregar ninja</button>

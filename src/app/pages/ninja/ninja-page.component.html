@@ -1,4 +1,12 @@
+<section class="row g-5">
+  <div class="col-12 col-sm-6">
+    <h1>Nuevo ninja</h1>
+    <ninja-add (ninjaNuevo)="agregarNinja($event)" />
+  </div>
 
-<h1>Listado de ninjas</h1>
-<ninja-lista [ninjasHijo]="ninjasPadre()" />
-<ninja-add (ninjaNuevo)="agregarNinja($event)" />
+  <div class="col-12 col-sm-6">
+    <h1>Listado de ninjas</h1>
+    <ninja-lista [ninjasHijo]="ninjasPadre()" />
+  </div>
+
+</section>
