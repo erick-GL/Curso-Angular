@@ -1,12 +1,3 @@
 
 <h1>Listado de ninjas</h1>
-<ul>
-  @for (ninja of ninjasPadre(); track ninja.id;let idx = $index) {
-    <li>
-      <span>
-        {{idx + 1}} - {{ninja.nombre}}
-        <strong> ({{ ninja.poder }})</strong>
-      </span>
-    </li>
-  }
-</ul>
+<ninja-lista [ninjasHijo]="ninjasPadre()" />

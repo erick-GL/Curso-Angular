@@ -1,11 +1,12 @@
 import { Component, signal } from "@angular/core";
 import { Ninja } from "../../interfaces/ninja.interface";
+import { NinjaLista } from "../../components/ninja-lista/ninja-lista";
 
 
 
 @Component({
   selector: 'ninja-page-component',
-  imports: [],
+  imports: [NinjaLista],
   templateUrl: './ninja-page.component.html',
 })
 
