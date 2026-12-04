@@ -17,13 +17,13 @@ export class CharacterAdd {
       return;
     }
 
-    const character: Character = {
+    const newCharacter: Character = {
       id: Math.floor(Math.random() * 1000),
       name: this.name(),
       power: this.power(),
       ability: this.ability(),
     };
-    this.newCharacter.emit(character);
+    this.newCharacter.emit(newCharacter);
     this.resetFields();
 
   }

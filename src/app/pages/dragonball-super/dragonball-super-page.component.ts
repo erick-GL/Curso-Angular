@@ -21,7 +21,7 @@ export class DragonballSuperPageComponent {
   addCharacter(character: Character) {
 
     // update con spread: crea un array nuevo y así el signal detecta el cambio
-    this.characters.update((list) => [...list, character]);
-
+    this.characters.update(
+      list => [...list, character]);
   }
 }
