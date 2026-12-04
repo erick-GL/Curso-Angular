@@ -14,6 +14,12 @@ export class NinjaAdd {
   ninjaNuevo = output<Ninja>();
 
   agregarNinja() {
-    console.log(`${Date.now()} ${this.nombre()} ${this.poder()}`)
+    this.ninjaNuevo.emit({id: Date.now(), nombre: this.nombre(), poder: this.poder()});
+    this.resetNinja();
+  }
+
+  resetNinja() {
+    this.nombre.set('');
+    this.poder.set('');
   }
 }

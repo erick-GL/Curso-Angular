@@ -18,4 +18,7 @@ export class NinjaPageComponent {
     {id: 2, nombre: 'Sasuke', poder: 'Chidori'},
   ]);
 
+    agregarNinja(ninja: Ninja) {
+      this.ninjasPadre.update(lista => [...lista, ninja])
+    }
 }
